@@ -1,30 +1,34 @@
-### Hey There 👋
+## Aniket Mishra
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/5679180/79618120-0daffb80-80be-11ea-819e-d2b0fa904d07.gif" width="27px">
-  <br><br>
-  <samp>
-I'm Aniket. An IT Engineer from London,ON.
-    <br>
-    - 🔭 I usually work on something magnificent :) 
-     <br><br>Contact me on 💬<a href="https://linkedin.com/in/aniketmishra267/">LinkedIn</a> or 📫<a href="mailto:mishraaniket267@gmail.com">Send an Email</a>
-     <br><br>Web: <a href="https://about.me/aniketmishra">ANIKET</a>
-     <br>
- <!-- Dev Profile: <img src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" alt="Aniket ☕ 's DEV Profile" height="30" width="30">
-</a>
-  </samp>
+**Business & Information Systems Specialist** based in London, Ontario.
+I build clean, performance-focused web experiences and full-stack applications.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-1f6feb?style=flat-square&logo=githubpages&logoColor=white)](https://galiieo.github.io/aniket.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aniketmishra267-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aniketmishra267)
+[![Email](https://img.shields.io/badge/Email-mishraaniket267%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mishraaniket267@gmail.com)
+
+---
+
+### What I work with
+
+| Area | Tools |
+|---|---|
+| **Languages** | JavaScript (ES6+), PHP, HTML5, CSS3, SQL |
+| **Frontend** | Webpack, GSAP, Locomotive Scroll, AOS |
+| **Backend / Data** | PHP, MySQL |
+| **Tooling** | Git, ESLint, Prettier, Lighthouse CI, GitHub Actions |
+
+### Featured
+
+**[aniket.github.io](https://github.com/GaLiIeo/aniket.github.io)** — my portfolio site. Webpack-bundled, animated with GSAP and Locomotive Scroll, theme-toggleable. The README has the full feature list.
+
+---
+
+<p align="left">
+  <a href="https://github.com/GaLiIeo">
+    <img src="https://github-readme-stats.vercel.app/api?username=GaLiIeo&show_icons=true&hide_border=true&count_private=false&include_all_commits=false" alt="GitHub stats" height="150"/>
+  </a>
+  <a href="https://github.com/GaLiIeo">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaLiIeo&layout=compact&hide_border=true&langs_count=6" alt="Top languages" height="150"/>
+  </a>
 </p>
-<!--
-**Novartus/Novartus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
